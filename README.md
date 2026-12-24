@@ -17,6 +17,19 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 
 
 ## Quick Links
+
+| Conference | Submission | Notification | 2027 |
+| ---------- | ---------- | ------------ | ---- | 
+| [CCS](#CCS) | ~April | ~July |   | 
+| [NDSS](#NDSS) | ~July | ~September |   | 
+| [S&P](#S&P) | ~November | ~March |  | 
+| [SIGCOMM](#SIGCOMM) | ~February | ~May |  | 
+| [INFOCOM](#INFOCOM) | ~July | ~December |  |  
+| [NSDI](#NSDI) | ~September | ~December |  | 
+| [WWW](#WWW) | ~October | ~January |  |
+| [KDD](#KDD) | ~February | ~May |  | 
+| [AAAI](#AAAI) | ~Aug | ~December |  | 
+
 | Conference | Submission | Notification | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 |
 | ---------- | ---------- | ------------ | ---- | ---- | ---- | ---- | ---- | ---- |
 | [CCS](#CCS) | ~April | ~July |  [🔗](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html) | [🔗](https://www.sigsac.org/ccs/CCS2025/accepted-papers/) | [🔗](https://www.sigsac.org/ccs/CCS2024/program/accepted-papers.html) | [🔗](https://www.sigsac.org/ccs/CCS2023/tocs/tocs-ccs23.html) | [🔗](https://www.sigsac.org/ccs/CCS2022/program/accepted-papers.html) | [🔗](https://www.sigsac.org/ccs/CCS2021/accepted-papers.html) |  
@@ -33,6 +46,7 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 ## CCS
 | Year | Official Website |  Paper List | Deadline | Notification | Conference | Location |
 | ---------- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
+| 2027| [🏠 website](https://www.sigsac.org/ccs/CCS2027/)| | | | 2027-10-11| Atlanta, USA|
 | 2026| [🏠 website](https://www.sigsac.org/ccs/CCS2026/)| [🔗 link](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html)|2026-04-29 |2026-07-17 | 2026-11-15| Hague, Netherlands|
 | 2025| [🏠 website](https://www.sigsac.org/ccs/CCS2025/)| [🔗 link](https://www.sigsac.org/ccs/CCS2025/accepted-papers/)| 2025-04-14| 2025-07-01| 2025-10-13| Taipei, Taiwan|
 | 2024| [🏠 website](https://www.sigsac.org/ccs/CCS2024/)| [🔗 link](https://www.sigsac.org/ccs/CCS2024/program/accepted-papers.html)| 2024-04-29| 2024-07-04| 2024-10-14| Salt Lake, USA|
@@ -59,7 +73,7 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 ## S&P
 | Year | Official Website |  Paper List | Deadline | Notification | Conference | Location |
 | ---------- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2027| [🏠 website](https://www.ieee-security.org/TC/SP2027/cfpapers.html)| |2026-11-17| 2027-03-05| | Montreal, Canada|
+| 2027| [🏠 website](https://www.ieee-security.org/TC/SP2027/cfpapers.html)| |2026-11-17| 2027-03-05| 2027-05-17| Montreal, Canada|
 | 2026| [🏠 website](https://www.ieee-security.org/TC/SP2026/)| [🔗 link](https://www.ieee-security.org/TC/SP2026/accepted-papers.html)| 2025-11-13| 2026-03-09| 2026-05-18| San Francisco, CA|
 | 2025| [🏠 website](https://www.ieee-security.org/TC/SP2025/)| [🔗 link](https://www.ieee-security.org/TC/SP2025/accepted-papers.html)| 2024-11-14| 2025-03-10| 2025-05-12| San Francisco, CA|
 | 2024| [🏠 website](https://www.ieee-security.org/TC/SP2024/)| [🔗 link](https://www.ieee-security.org/TC/SP2024/accepted-papers.html)| 2023-12-06| 2024-03-08| 2024-05-20| San Francisco, CA|
@@ -72,6 +86,7 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 ## SIGCOMM
 | Year | Official Website |  Paper List | Deadline | Notification | Conference | Location |
 | ---------- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
+| 2027| [🏠 website](https://conferences.sigcomm.org/sigcomm/2027/)| | 2027-02-02| | 2027-08-08| Bangkok, Thailand|
 | 2026| [🏠 website](https://conferences.sigcomm.org/sigcomm/2026/)| [🔗 link](https://conferences.sigcomm.org/sigcomm/2026/accepted/)| 2026-02-06|2026-05-11 | 2026-08-17| Denver, USA|
 | 2025| [🏠 website](https://conferences.sigcomm.org/sigcomm/2025/)| [🔗 link](https://conferences.sigcomm.org/sigcomm/2025/program/papers-info/)| 2025-01-31| 2025-04-29| 2025-09-08| Coimbra, Portugal|
 | 2024| [🏠 website](https://conferences.sigcomm.org/sigcomm/2024/)| [🔗 link](https://conferences.sigcomm.org/sigcomm/2024/accepted-papers/)| 2024-02-02| 2024-05-07| 2024-08-04| Sydney, Australia|
@@ -110,7 +125,7 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 ## WWW
 | Year | Official Website |  Paper List | Deadline | Notification | Conference | Location |
 | ---------- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2027| | | | | | |
+| 2027| [🏠 website](https://www2027.thewebconf.org/)| |2026-10-25 | 2027-01-04| 2027-05-12| Dublin, Ireland|
 | 2026| [🏠 website](https://www2026.thewebconf.org/)| [🔗 link](https://www2026.thewebconf.org/accepted/research-tracks.html)| 2025-10-07| 2026-01-13| 2026-04-13| Dubai, UAE|
 | 2025| [🏠 website](https://www2025.thewebconf.org/)| [🔗 link](https://www2025.thewebconf.org/full-schedule)| 2024-10-14| 2025-01-20| 2025-04-28| Sydney, Australia|
 | 2024| [🏠 website](https://www2024.thewebconf.org/)| [🔗 link](https://www.sigweb.org/toc/www24.html)| 2023-10-12| 2024-02-01| 2024-05-13| Singapore|
@@ -123,7 +138,7 @@ Some Conferences' accepted paper lists (including Network, Security, AI) 顶会�
 ## KDD
 | Year | Official Website |  Paper List | Deadline | Notification | Conference | Location |
 | ---------- | ---------- | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2027| [🏠 website](https://kdd2027.kdd.org/research-track-call-for-papers/)| | 2026-07-26| 2026-11-14| 2027-08-01| San Jose, USA|
+| 2027| [🏠 website](https://kdd2027.kdd.org/research-track-call-for-papers/)| | 2027-01-25| 2027-05-03| 2027-08-01| San Jose, USA|
 | 2026| [🏠 website](https://kdd2026.kdd.org/)| [🔗 link](https://kdd2026.kdd.org/papers/)| 2026-02-08| 2026-05-16| 2026-08-09| Jeju, Korea|
 | 2025| [🏠 website](https://kdd2025.kdd.org/)| [🔗 link](https://kdd2025.kdd.org/research-track-papers-2/)| 2025-02-10| 2025-05-16| 2025-08-03| Toronto, Canada|
 | 2024| [🏠 website](https://kdd2024.kdd.org/)| [🔗 link](https://kdd2024.kdd.org/research-track-papers/)| 2024-02-08| 2024-05-16| 2024-08-25| Barcelona, Spain|
